@@ -1,6 +1,6 @@
 ### Adding Promo Slider
 * Login to the [Admin](http://redrosetea.com/admin). 
-* Navigate to Storefront Design > [Design Options](https://redrosetea.com/manage/storefront-manager/carousel) in the side admin menu.
+* Navigate to Storefront > [Home Page Carousel](https://redrosetea.com/manage/storefront-manager/carousel) in the side admin menu.
 
 ![](https://store-mw26x.mybigcommerce.com/template/docs/slider.png)
 1. Choose a blank slide 
